@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abubakar — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Personal page of Abubakar" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">THE NOAG</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#10TH NOTES">10TH NOTES</a>
+        <a href="#Coming Soon">Coming Soon</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div class="hero-card">
+        <div class="avatar" aria-hidden="true">A</div>
+        <div class="hero-text">
+          <h2>Welcome The National Officers Academy Gogran</h2>
+          <p class="lead">Web developer &amp; designer. I build clean, responsive websites and enjoy learning new web technologies.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#projects">10th Notes</a>
+            <a class="btn btn-outline" href="#contact">Contact me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h3>About</h3>
+      <p>Passionate about front-end development, accessible UI, and performance. I like converting ideas to real websites and apps.</p>
+    </section>
+
+    <section id="skills" class="card grid">
+      <div>
+        <h4>Skills</h4>
+        <ul class="list">
+          <li>HTML5 &amp; Semantic Markup</li>
+          <li>CSS3 (Flexbox, Grid, Animations)</li>
+          <li>Responsive Design</li>
+          <li>Basic JavaScript</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul class="list">
+          <li>VS Code</li>
+          <li>Git &amp; GitHub</li>
+          <li>Chrome DevTools</li>
+          <li>Figma (for quick designs)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h3>Projects</h3>
+      <div class="projects">
+        <article class="project">
+          <h5>Portfolio Website</h5>
+          <p>A simple, fast single-page portfolio showing projects and contact info.</p>
+        </article>
+        <article class="project">
+          <h5>Landing Page</h5>
+          <p>Responsive landing page with hero, features, and contact form.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h3>Contact</h3>
+      <p>If you'd like to reach me, use this sample email: <strong>abubakar@example.com</strong></p>
+      <p>Or use social links (replace with real URLs):</p>
+      <p class="social">
+        <a href="#" aria-label="GitHub">GitHub</a> ·
+        <a href="#" aria-label="LinkedIn">LinkedIn</a> ·
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> THE NOAG</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
